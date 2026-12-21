@@ -8,10 +8,10 @@ GEM
       tilt
     logger (1.7.0)
     prettier_print (1.2.1)
-    prism (2.1.0-aarch64-linux-gnu)
-    prism (2.1.0-arm64-darwin)
-    prism (2.1.0-x86_64-linux-gnu)
-    rbs (4.2.0)
+    prism (2.3.0-aarch64-linux-gnu)
+    prism (2.3.0-arm64-darwin)
+    prism (2.3.0-x86_64-linux-gnu)
+    rbs (4.3.0)
       logger
       prism (>= 1.6.0)
       tsort
