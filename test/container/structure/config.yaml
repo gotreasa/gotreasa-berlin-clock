@@ -16,11 +16,11 @@ commandTests:
     args: ['node']
     exitCode: 0
     expectedOutput: ['/usr/local/bin/node']
-  - name: '🔎  node is version 24'
+  - name: '🔎  node is version 26'
     command: 'node'
     args: ['--version']
     exitCode: 0
-    expectedOutput: ['v24.']
+    expectedOutput: ['v26.']
   - name: '🚫 npm is not shipped in the runtime image'
     command: 'sh'
     args: ['-c', 'command -v npm npx || echo absent']

@@ -1,4 +1,4 @@
-FROM node:24 AS build
+FROM node:26 AS build
 
 WORKDIR /usr/src/app
 
@@ -17,7 +17,7 @@ COPY src src
 COPY test/container/integration/goss.yaml goss.yaml
 
 # Build final image using small base image.
-FROM node:24-alpine
+FROM node:26-alpine
 
 # Update any out of date packages, keeping no package cache in the image.
 # The app runs with node directly, so drop the npm CLI the base image ships:
